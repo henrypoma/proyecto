@@ -1,0 +1,7 @@
+/vendor/
+.env
+.DS_Store
+Thumbs.db
+*.log
+composer.lock
+node_modules/
